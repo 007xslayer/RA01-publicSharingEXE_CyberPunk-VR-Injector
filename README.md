@@ -8,6 +8,7 @@ No Linux support yet maybe one day but not yet. I truly don't understand Linux u
 
 # Bug Report Format Required ->
 Title:
+
 Environment:
 - OS:
 - Browser/App Version:
@@ -16,11 +17,17 @@ Steps to Reproduce:
 1.
 2.
 3.
+
 Expected Result:
+
 Actual Result:
+
 Severity:
+
 Priority:
+
 Attachments:
+
 Additional Context:
 
 ** Any bugs not formatted properly WILL likely be deleted Without a response.
