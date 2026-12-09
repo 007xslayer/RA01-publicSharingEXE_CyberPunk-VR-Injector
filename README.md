@@ -11,8 +11,10 @@ Title:
 
 Environment:
 - OS:
-- Browser/App Version:
-- Device:
+- Game Version:
+- Mod Version:
+- GPU:
+- Headset:
 Steps to Reproduce:
 1.
 2.
