@@ -24,11 +24,8 @@ Expected Result:
 
 Actual Result:
 
-Severity:
-
-Priority:
-
 Attachments:
+(Logs)
 
 Additional Context:
 
