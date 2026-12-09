@@ -7,7 +7,7 @@ https://www.nexusmods.com/cyberpunk2077/mods/35273?tab=posts&BH=3
 No Linux support yet maybe one day but not yet. I truly don't understand Linux under the hood so I can't code for it. It will take me hours of research to be able to do so and it's a back burner project since Windows is the primary driver here and the most trustable operating system.
 
 # Bug Report Format Required ->
-Title:
+Title: Provide a title.
 
 Environment:
 - OS:
