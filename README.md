@@ -26,7 +26,7 @@ Expected Result:
 Actual Result:
 
 Attachments:
-(Logs)
+(Logs, pictures, short video can help too)
 
 Additional Context:
 
