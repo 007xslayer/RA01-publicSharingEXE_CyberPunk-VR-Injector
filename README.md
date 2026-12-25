@@ -1,3 +1,5 @@
+Safety notice: someone posted a fake "fix" here that asked people to paste a command into PowerShell. It was very likely malware and has been removed. RA01 fixes only come as official releases from me. I will never ask you to paste a command into PowerShell or a terminal. If you ran it, disconnect that PC, run a full antivirus scan, and change your passwords from a different device.
+
 # RA01-PublicSharing-CyberPunk-VR-Injector
 This is the publicly shared kit; it only contains the compiled project and none of my methodology while building it or source code.
 
